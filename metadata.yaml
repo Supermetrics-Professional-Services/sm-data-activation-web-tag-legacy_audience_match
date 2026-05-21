@@ -1,0 +1,6 @@
+homepage: "https://www.supermetrics.com"
+documentation: "https://github.com/Supermetrics-Professional-Services/sm-data-activation-web-tag#readme"
+versions:
+  # Latest version
+  - sha: 
+    changeNotes: "Initial release"
