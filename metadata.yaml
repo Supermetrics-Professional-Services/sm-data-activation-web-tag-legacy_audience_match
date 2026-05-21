@@ -1,6 +1,6 @@
 homepage: "https://www.supermetrics.com"
-documentation: "https://github.com/Supermetrics-Professional-Services/sm-data-activation-web-tag#readme"
+documentation: "https://github.com/Supermetrics-Professional-Services/sm-data-activation-web-tag-legacy_audience_match#readme"
 versions:
   # Latest version
-  - sha: 
+  - sha: 3bbd0d6a36d709fdf5f31afb792826ba609427b7
     changeNotes: "Initial release"
